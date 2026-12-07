@@ -1,15 +1,15 @@
 name = "Nova MTR"
 author = "AwesomeKalin55, Quanti, Curt"
-version = "40"
+version = "43"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "36f3616c244d82ee6cbc55dc5d51bec824d5bc60b0736511e9ca5195e212a984"
+hash = "e5ae573a831e7ebba70014cb6017686fbe11ef43db7d0e6e9ba1a8efec497f16"
 
 [versions]
-fabric = "0.19.2"
+fabric = "0.20.1"
 minecraft = "1.20.1"
 
 [options]
