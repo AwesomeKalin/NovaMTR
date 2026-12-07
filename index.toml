@@ -357,6 +357,11 @@ hash = "d7145fd1bd8b4bb6a3b84652a96a68870fb3ab32230f27520bb9362fd17ec39f"
 metafile = true
 
 [[files]]
+file = "mods/mrw.pw.toml"
+hash = "48ff3579db0810c1ae0ce28926dc9aa33ac8b262f5d78b52eb238e7792d1f6b2"
+metafile = true
+
+[[files]]
 file = "mods/mtr-france-addon.pw.toml"
 hash = "8612369af57be9506d0e3a3ebf65889f6da4e1880444ab7d52aaec3604ca478b"
 metafile = true

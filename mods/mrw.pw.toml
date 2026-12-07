@@ -1,0 +1,13 @@
+name = "MTR Rail Works"
+filename = "mtr-rail-works-fabric-0.3.0-beta.3+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xqd2bMI8/versions/RTGtrgWK/mtr-rail-works-fabric-0.3.0-beta.3%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "19bb860353d159cc9b9ac6482d613c41116f2059b15c0f8f37e3f034bd9ca2634bba31f5fbcf7f77ad28812e30f6aec375c4522d253593d9224c7c6b19b2ff46"
+
+[update]
+[update.modrinth]
+mod-id = "xqd2bMI8"
+version = "RTGtrgWK"
