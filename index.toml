@@ -295,7 +295,7 @@ metafile = true
 
 [[files]]
 file = "mods/metropolis.pw.toml"
-hash = "dfe311c0b4a6830892f71229e350392276caa8ca620ae07089ae6ba18349e416"
+hash = "6f2b567f504bd04e602f23c8c07b0959b8699eec3629148618e9a669fdd92f2b"
 metafile = true
 
 [[files]]
