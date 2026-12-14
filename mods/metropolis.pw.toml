@@ -1,13 +1,13 @@
 name = "Métropolis."
-filename = "Metropolis-0.6.0-beta+fabric-1.20.1_20260718.jar"
+filename = "Metropolis-0.7.3-beta+fabric-1.20.1_20261022.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/g5AOeP4R/versions/l3kEPzoo/Metropolis-0.6.0-beta%2Bfabric-1.20.1_20260718.jar"
+url = "https://cdn.modrinth.com/data/g5AOeP4R/versions/3l9iP93b/Metropolis-0.7.3-beta%2Bfabric-1.20.1_20261022.jar"
 hash-format = "sha512"
-hash = "6a3b50bc84553f34bd9b25e6128ff331728e6b1b7c98f93638d30a847802d196ec1bf5d9825093f4c5c4b68f901e54ac8ab40e86a58ea036a54317cbd44c6e51"
+hash = "a5e36cea3007d332037c72852dd101b00b365cffe9f751e3e498cac95c1d15336db9c2bd7d0ed035d241593f8dfe8e4eea977dc9778c055dacd0f0384edf189b"
 
 [update]
 [update.modrinth]
 mod-id = "g5AOeP4R"
-version = "l3kEPzoo"
+version = "3l9iP93b"
