@@ -473,13 +473,13 @@ hash = "c890e5a6241113a49c30241c8f08cab161ae3880ca0f6f9325aecd4b76adf6a8"
 metafile = true
 
 [[files]]
-file = "mods/watermedia-binaries.pw.toml"
-hash = "19d60abf72f00720fea47bf86b787e4f5a586fbd161793f1a9dd993d6243892f"
+file = "mods/watermedia-platform-extension.pw.toml"
+hash = "0062dda8f42a501bb04bab010a42ed858528a6135f46d3ca51df734bd0cea745"
 metafile = true
 
 [[files]]
 file = "mods/watermedia.pw.toml"
-hash = "b9b478884d88d6d7b3075352e1be08346bdb4006733207e5b2bde598ac5cd432"
+hash = "9c14d2011a343872dfa72aee64ef7beb2f9f9e47867807b4b03726cfa8e429b7"
 metafile = true
 
 [[files]]
