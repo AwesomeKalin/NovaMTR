@@ -45,6 +45,11 @@ hash = "15385164e2cd07cce7493a10d6d87df5c7bce587a866613126be3b54b6b28fc7"
 metafile = true
 
 [[files]]
+file = "mods/connectivity.pw.toml"
+hash = "5bb05959f30737fc33afd317d7ccad695d93f22222eb4753f3b0d128dc6e7c03"
+metafile = true
+
+[[files]]
 file = "mods/consistencyplus.pw.toml"
 hash = "9038df278e3e1b651a10221db8b5d64c9773f5ed0a32641fe8fd069951f00c90"
 metafile = true
@@ -82,6 +87,11 @@ metafile = true
 [[files]]
 file = "mods/creativecore.pw.toml"
 hash = "9b0f4f36b9ac31186fb56b96ed0bb5d2b610302b67991a77cd4515ee1681d00b"
+metafile = true
+
+[[files]]
+file = "mods/cupboard.pw.toml"
+hash = "56e8f1135aa5ab37b34b5040457499a78adedf84d8a0542315a51c29cf54f0dc"
 metafile = true
 
 [[files]]
