@@ -1,12 +1,12 @@
 name = "Nova MTR"
 author = "AwesomeKalin55, Quanti, Curt"
-version = "44-hotfix-2"
+version = "44-hotfix-3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2371a57fb181b30bf0a7a11c2c1b3c38a2bfa5d86596790a6c0f384a0f809a9d"
+hash = "9adafc5ba71cadef3b1828754230fe0794ae7b4e4dad2eb83dfce2fa32fcfe0e"
 
 [versions]
 fabric = "0.20.1"
