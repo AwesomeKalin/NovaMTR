@@ -1,13 +1,13 @@
 name = "Tianjin Metro"
-filename = "Tianjin-Metro-1.1.3+1.20.1.jar"
+filename = "Tianjin-Metro-1.1.2+1.20.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/P0Pb6K4u/versions/Q9fqiwEr/Tianjin-Metro-1.1.3%2B1.20.1.jar"
+url = "https://cdn.modrinth.com/data/P0Pb6K4u/versions/kQofpE4F/Tianjin-Metro-1.1.2%2B1.20.4.jar"
 hash-format = "sha512"
-hash = "47fb57f6a608cf7af58799204729a4673cff2bb72a19011bea8276a9475931d10d6f645711f0ff3e1bfb040c83a31677a5f7a5939b8f4bb42bb7ed7986d31736"
+hash = "7417037868b7aaa4700b147cf853d7c8d7087553268e69f42ebf00bd3702a727e0ed080b9ff0cc649d535491494e36ceaae8aeb7bbdb8b491371d71c92ba29a5"
 
 [update]
 [update.modrinth]
 mod-id = "P0Pb6K4u"
-version = "Q9fqiwEr"
+version = "kQofpE4F"
