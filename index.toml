@@ -474,7 +474,7 @@ metafile = true
 
 [[files]]
 file = "mods/watermedia-platform-extension.pw.toml"
-hash = "0062dda8f42a501bb04bab010a42ed858528a6135f46d3ca51df734bd0cea745"
+hash = "2ee25e2dc1d283dc8ca6070cb3540800f50d31d1985335fd364e13c3aee87028"
 metafile = true
 
 [[files]]
