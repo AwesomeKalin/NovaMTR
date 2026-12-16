@@ -439,7 +439,7 @@ metafile = true
 
 [[files]]
 file = "mods/tianjin-metro.pw.toml"
-hash = "0be8f02fe3d846b8495e851cb2de9b1a1324f50b40c915d310001dc7ead0494f"
+hash = "e66b2d099c2be9f21e07f9fedff19f8b811fbbd3840c9a03078338c99ed9005f"
 metafile = true
 
 [[files]]
@@ -464,22 +464,12 @@ metafile = true
 
 [[files]]
 file = "mods/watermedia-binaries.pw.toml"
-hash = "d9fbb3ea558cf2734fe44cf5247c18dbfe431a08e0b4853caffa1df38e49090c"
-metafile = true
-
-[[files]]
-file = "mods/watermedia-yt-plugin.pw.toml"
-hash = "5f53ab823f9c769fd34ceb294a69dfafc14ae044971e0134c54bc058e77f24d1"
+hash = "19d60abf72f00720fea47bf86b787e4f5a586fbd161793f1a9dd993d6243892f"
 metafile = true
 
 [[files]]
 file = "mods/watermedia.pw.toml"
-hash = "e346c9b3b8c9fe84ed841e3d811fe0e244e737231398d682cfe14f711e02a1c4"
-metafile = true
-
-[[files]]
-file = "mods/watervision.pw.toml"
-hash = "1d954e3b9985b3434b38bf84d8a4a615180aa1b0dc2c4088e06f37bfbb879067"
+hash = "b9b478884d88d6d7b3075352e1be08346bdb4006733207e5b2bde598ac5cd432"
 metafile = true
 
 [[files]]
