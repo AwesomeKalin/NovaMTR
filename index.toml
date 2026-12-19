@@ -339,8 +339,8 @@ hash = "fc18d9447a144e61755a405ba972c3786b711719a303c960584f6e295db5b668"
 metafile = true
 
 [[files]]
-file = "mods/nmtr-locometal-1.0.0.jar"
-hash = "245a4193ab3a8f71d34d3e5ff20f121de7c2aa6e39531e1c89ee724d8a1220d6"
+file = "mods/nmtr-locometal-1.0.1.jar"
+hash = "eae83e0c42cb3fdb79cda3e1855d700228adc5717114ba79d7da67984d6a5a38"
 
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
